@@ -1,0 +1,6 @@
+mlruns/
+__pycache__/
+*.pth
+models/
+beed_data.zip
+beed_csv/
